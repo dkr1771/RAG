@@ -1,0 +1,2181 @@
+[
+  {
+    "chunk_id": "chunk_0",
+    "text": "What is Git? It is a version control system that help us to track  the changes in the  code  and collaborate with multiple developers. Why Git?",
+    "enriched": {
+      "text": "What is Git? It is a version control system that help us to track  the changes in the  code  and collaborate with multiple developers. Why Git?",
+      "entities": [
+        {
+          "name": "Git",
+          "type": "Software"
+        },
+        {
+          "name": "code",
+          "type": "Data"
+        },
+        {
+          "name": "developers",
+          "type": "Role"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "version control system",
+          "type": "System Category"
+        },
+        {
+          "name": "changes",
+          "type": "Modification Event"
+        },
+        {
+          "name": "collaboration",
+          "type": "Activity"
+        }
+      ],
+      "attributes": [
+        {
+          "entity": "Git",
+          "property": "type",
+          "value": "version control system"
+        },
+        {
+          "entity": "Git",
+          "property": "purpose",
+          "value": "track changes"
+        },
+        {
+          "entity": "Git",
+          "property": "purpose",
+          "value": "facilitate collaboration"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "Git",
+          "predicate": "is a",
+          "object": "version control system"
+        },
+        {
+          "subject": "Git",
+          "predicate": "helps track",
+          "object": "changes in code"
+        },
+        {
+          "subject": "Git",
+          "predicate": "enables",
+          "object": "collaboration with multiple developers"
+        }
+      ],
+      "summary": "Git is a version control system that helps track changes in code and facilitates collaboration among multiple developers."
+    }
+  },
+  {
+    "chunk_id": "chunk_1",
+    "text": "It enable track change in code\nCollaboration without conflicts\nRollback to previous version\nGit workflow\nWorking directory  \u00e0  Staging area  \u00e0 Local repository \u00e0 Remote repository\n(modify files)\t\t      (git add)\t\t(git commit)\t\t(git push)\nCommon Git Commands",
+    "enriched": {
+      "text": "It enable track change in code\nCollaboration without conflicts\nRollback to previous version\nGit workflow\nWorking directory  \u00e0  Staging area  \u00e0 Local repository \u00e0 Remote repository\n(modify files)\t\t      (git add)\t\t(git commit)\t\t(git push)\nCommon Git Commands",
+      "entities": [
+        {
+          "name": "Track change",
+          "type": "feature"
+        },
+        {
+          "name": "Code",
+          "type": "software component"
+        },
+        {
+          "name": "Collaboration",
+          "type": "activity"
+        },
+        {
+          "name": "Conflicts",
+          "type": "issue"
+        },
+        {
+          "name": "Rollback",
+          "type": "action"
+        },
+        {
+          "name": "Version",
+          "type": "state"
+        },
+        {
+          "name": "Git",
+          "type": "version control system"
+        },
+        {
+          "name": "Workflow",
+          "type": "process"
+        },
+        {
+          "name": "Working directory",
+          "type": "Git stage"
+        },
+        {
+          "name": "Staging area",
+          "type": "Git stage"
+        },
+        {
+          "name": "Local repository",
+          "type": "Git stage"
+        },
+        {
+          "name": "Remote repository",
+          "type": "Git stage"
+        },
+        {
+          "name": "Files",
+          "type": "data"
+        },
+        {
+          "name": "git add",
+          "type": "Git command"
+        },
+        {
+          "name": "git commit",
+          "type": "Git command"
+        },
+        {
+          "name": "git push",
+          "type": "Git command"
+        },
+        {
+          "name": "Git Commands",
+          "type": "category"
+        }
+      ],
+      "concepts": [
+        "Version Control",
+        "Conflict Resolution",
+        "Software Development Workflow",
+        "Git Workflow Stages",
+        "Git Operations"
+      ],
+      "attributes": {
+        "Collaboration": "without conflicts",
+        "Version": "previous",
+        "Git Commands": "Common"
+      },
+      "relationships": [
+        {
+          "subject": "Git",
+          "predicate": "enables",
+          "object": "Track change"
+        },
+        {
+          "subject": "Track change",
+          "predicate": "applies to",
+          "object": "Code"
+        },
+        {
+          "subject": "Git",
+          "predicate": "facilitates",
+          "object": "Collaboration"
+        },
+        {
+          "subject": "Collaboration",
+          "predicate": "occurs without",
+          "object": "Conflicts"
+        },
+        {
+          "subject": "Git",
+          "predicate": "allows",
+          "object": "Rollback"
+        },
+        {
+          "subject": "Rollback",
+          "predicate": "targets",
+          "object": "previous Version"
+        },
+        {
+          "subject": "Git workflow",
+          "predicate": "includes stage",
+          "object": "Working directory"
+        },
+        {
+          "subject": "Git workflow",
+          "predicate": "includes stage",
+          "object": "Staging area"
+        },
+        {
+          "subject": "Git workflow",
+          "predicate": "includes stage",
+          "object": "Local repository"
+        },
+        {
+          "subject": "Git workflow",
+          "predicate": "includes stage",
+          "object": "Remote repository"
+        },
+        {
+          "subject": "Working directory",
+          "predicate": "precedes",
+          "object": "Staging area"
+        },
+        {
+          "subject": "Staging area",
+          "predicate": "precedes",
+          "object": "Local repository"
+        },
+        {
+          "subject": "Local repository",
+          "predicate": "precedes",
+          "object": "Remote repository"
+        },
+        {
+          "subject": "Working directory",
+          "predicate": "action",
+          "object": "modify files"
+        },
+        {
+          "subject": "Staging area",
+          "predicate": "action",
+          "object": "git add"
+        },
+        {
+          "subject": "Local repository",
+          "predicate": "action",
+          "object": "git commit"
+        },
+        {
+          "subject": "Remote repository",
+          "predicate": "action",
+          "object": "git push"
+        },
+        {
+          "subject": "git add",
+          "predicate": "is a type of",
+          "object": "Git Commands"
+        },
+        {
+          "subject": "git commit",
+          "predicate": "is a type of",
+          "object": "Git Commands"
+        },
+        {
+          "subject": "git push",
+          "predicate": "is a type of",
+          "object": "Git Commands"
+        }
+      ],
+      "summary": "The text outlines the core functionalities and workflow of Git, a version control system. It emphasizes Git's ability to track code changes, enable collaborative development without conflicts, and revert to prior versions. The Git workflow progresses through distinct stages: Working directory, Staging area, Local repository, and Remote repository, each associated with specific operations like modifying files, `git add`, `git commit`, and `git push`."
+    }
+  },
+  {
+    "chunk_id": "chunk_2",
+    "text": "Common Git Commands\ngit init\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f     \t\t# Initialize repo\ngit clone\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\t \t# Copy repo\ngit status\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# Check status\ngit add .",
+    "enriched": {
+      "text": "Common Git Commands\ngit init\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f     \t\t# Initialize repo\ngit clone\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\t \t# Copy repo\ngit status\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# Check status\ngit add .",
+      "entities": [
+        {
+          "name": "git init",
+          "type": "Git Command"
+        },
+        {
+          "name": "git clone",
+          "type": "Git Command"
+        },
+        {
+          "name": "git status",
+          "type": "Git Command"
+        },
+        {
+          "name": "git add .",
+          "type": "Git Command"
+        },
+        {
+          "name": "repo",
+          "type": "Repository"
+        },
+        {
+          "name": "status",
+          "type": "Repository State"
+        },
+        {
+          "name": "changes",
+          "type": "Code Changes"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "Git Commands"
+        },
+        {
+          "name": "Repository Initialization"
+        },
+        {
+          "name": "Repository Cloning"
+        },
+        {
+          "name": "Repository Status Check"
+        },
+        {
+          "name": "Staging Changes"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Common"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "git init",
+          "predicate": "initializes",
+          "object": "repo"
+        },
+        {
+          "subject": "git clone",
+          "predicate": "copies",
+          "object": "repo"
+        },
+        {
+          "subject": "git status",
+          "predicate": "checks",
+          "object": "status"
+        },
+        {
+          "subject": "git add .",
+          "predicate": "stages",
+          "object": "changes"
+        }
+      ],
+      "summary": "The text lists common Git commands and their basic functions: initializing a repository, cloning a repository, checking repository status, and adding changes to the staging area."
+    }
+  },
+  {
+    "chunk_id": "chunk_3",
+    "text": "# Stage changes\ngit commit -m \"\"\u202f  \t# Save changes\ngit push\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# Upload changes\ngit pull\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# Fetch + merge changes\ngit branch\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# List branches\ngit checkout\u202f\u202f\u202f\u202f\u202f\t # Switch branch\ngit fetch \t\t# download latest changes from remote repo",
+    "enriched": {
+      "text": "# Stage changes\ngit commit -m \"\"\u202f  \t# Save changes\ngit push\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# Upload changes\ngit pull\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# Fetch + merge changes\ngit branch\u202f\u202f\u202f\u202f\u202f\u202f\u202f \t\t# List branches\ngit checkout\u202f\u202f\u202f\u202f\u202f\t # Switch branch\ngit fetch \t\t# download latest changes from remote repo",
+      "entities": [
+        {
+          "name": "git commit",
+          "type": "Git Command"
+        },
+        {
+          "name": "changes",
+          "type": "Code Modifications"
+        },
+        {
+          "name": "git push",
+          "type": "Git Command"
+        },
+        {
+          "name": "git pull",
+          "type": "Git Command"
+        },
+        {
+          "name": "git branch",
+          "type": "Git Command"
+        },
+        {
+          "name": "branches",
+          "type": "Git Structure"
+        },
+        {
+          "name": "git checkout",
+          "type": "Git Command"
+        },
+        {
+          "name": "branch",
+          "type": "Git Structure"
+        },
+        {
+          "name": "git fetch",
+          "type": "Git Command"
+        },
+        {
+          "name": "remote repo",
+          "type": "Git Repository"
+        }
+      ],
+      "concepts": [
+        "Git commands",
+        "Version control",
+        "Staging",
+        "Saving",
+        "Uploading",
+        "Fetching",
+        "Merging",
+        "Listing",
+        "Switching",
+        "Downloading",
+        "Git repository",
+        "Branching"
+      ],
+      "attributes": [
+        {
+          "name": "latest",
+          "applies_to": "changes"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "git commit",
+          "predicate": "saves",
+          "object": "changes"
+        },
+        {
+          "subject": "git push",
+          "predicate": "uploads",
+          "object": "changes"
+        },
+        {
+          "subject": "git pull",
+          "predicate": "fetches",
+          "object": "changes"
+        },
+        {
+          "subject": "git pull",
+          "predicate": "merges",
+          "object": "changes"
+        },
+        {
+          "subject": "git branch",
+          "predicate": "lists",
+          "object": "branches"
+        },
+        {
+          "subject": "git checkout",
+          "predicate": "switches",
+          "object": "branch"
+        },
+        {
+          "subject": "git fetch",
+          "predicate": "downloads",
+          "object": "changes"
+        },
+        {
+          "subject": "changes",
+          "predicate": "are from",
+          "object": "remote repo"
+        }
+      ],
+      "summary": "The text provides a list of common Git commands and their primary functions, including saving, uploading, fetching, merging, listing branches, switching branches, and downloading changes from a remote repository."
+    }
+  },
+  {
+    "chunk_id": "chunk_4",
+    "text": "Branching Strategy\nFeature Branching \u2192 Each feature in its own branch\nGit Flow:\nMain\u00e0  Production\nDev\u00e0  development\nTest\u00e0 test\nHelps to   work isolately in feature branch with making any issue in dev branch\nWhat is CI/CD?",
+    "enriched": {
+      "text": "Branching Strategy\nFeature Branching \u2192 Each feature in its own branch\nGit Flow:\nMain\u00e0  Production\nDev\u00e0  development\nTest\u00e0 test\nHelps to   work isolately in feature branch with making any issue in dev branch\nWhat is CI/CD?",
+      "entities": [
+        {
+          "name": "Feature Branching",
+          "type": "Branching Strategy"
+        },
+        {
+          "name": "Git Flow",
+          "type": "Branching Strategy"
+        },
+        {
+          "name": "Main branch",
+          "type": "Git Branch"
+        },
+        {
+          "name": "Dev branch",
+          "type": "Git Branch"
+        },
+        {
+          "name": "Test branch",
+          "type": "Git Branch"
+        },
+        {
+          "name": "Feature branch",
+          "type": "Git Branch"
+        },
+        {
+          "name": "CI/CD",
+          "type": "Software Development Practice"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "Branching Strategy",
+          "type": "Software Development Concept"
+        },
+        {
+          "name": "Production",
+          "type": "Environment/Stage"
+        },
+        {
+          "name": "Development",
+          "type": "Environment/Stage"
+        },
+        {
+          "name": "Testing",
+          "type": "Environment/Stage"
+        },
+        {
+          "name": "Isolation",
+          "type": "Benefit/Principle"
+        },
+        {
+          "name": "Issue Prevention",
+          "type": "Goal"
+        }
+      ],
+      "attributes": [
+        {
+          "entity": "Feature Branching",
+          "attribute": "description",
+          "value": "Each feature in its own branch"
+        },
+        {
+          "entity": "Main branch",
+          "attribute": "purpose",
+          "value": "Production"
+        },
+        {
+          "entity": "Dev branch",
+          "attribute": "purpose",
+          "value": "development"
+        },
+        {
+          "entity": "Test branch",
+          "attribute": "purpose",
+          "value": "test"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "Feature Branching",
+          "predicate": "is a type of",
+          "object": "Branching Strategy"
+        },
+        {
+          "subject": "Git Flow",
+          "predicate": "is a type of",
+          "object": "Branching Strategy"
+        },
+        {
+          "subject": "Main branch",
+          "predicate": "is for",
+          "object": "Production"
+        },
+        {
+          "subject": "Dev branch",
+          "predicate": "is for",
+          "object": "Development"
+        },
+        {
+          "subject": "Test branch",
+          "predicate": "is for",
+          "object": "Testing"
+        },
+        {
+          "subject": "Feature branch",
+          "predicate": "enables",
+          "object": "isolated work"
+        },
+        {
+          "subject": "isolated work",
+          "predicate": "prevents",
+          "object": "issues in dev branch"
+        }
+      ],
+      "summary": "The text introduces branching strategies, specifically Feature Branching and Git Flow. Git Flow defines branches for Production (Main), Development (Dev), and Testing (Test). Feature branches facilitate isolated work, which helps prevent issues in the development branch. The text concludes by posing a question about CI/CD."
+    }
+  },
+  {
+    "chunk_id": "chunk_5",
+    "text": "CI/CD = Continuous Integration & Continuous Delivery/Deployment\nIt is a DevOps practice that automates building, testing, and deploying code. Continuous Integration (CI)\nCI means developers frequently push code to a shared repository, and each change is automatically tested and built.",
+    "enriched": {
+      "text": "CI/CD = Continuous Integration & Continuous Delivery/Deployment\nIt is a DevOps practice that automates building, testing, and deploying code. Continuous Integration (CI)\nCI means developers frequently push code to a shared repository, and each change is automatically tested and built.",
+      "entities": [
+        {
+          "name": "CI/CD",
+          "type": "Practice"
+        },
+        {
+          "name": "Continuous Integration",
+          "type": "Practice"
+        },
+        {
+          "name": "Continuous Delivery",
+          "type": "Practice"
+        },
+        {
+          "name": "Continuous Deployment",
+          "type": "Practice"
+        },
+        {
+          "name": "DevOps practice",
+          "type": "Methodology"
+        },
+        {
+          "name": "code",
+          "type": "Asset"
+        },
+        {
+          "name": "developers",
+          "type": "Role"
+        },
+        {
+          "name": "shared repository",
+          "type": "System Component"
+        },
+        {
+          "name": "change",
+          "type": "Event"
+        }
+      ],
+      "concepts": [
+        "Automation",
+        "Building",
+        "Testing",
+        "Deploying",
+        "Frequent pushing"
+      ],
+      "attributes": {
+        "CI/CD": {
+          "full_form": "Continuous Integration & Continuous Delivery/Deployment",
+          "category": "DevOps practice"
+        },
+        "DevOps practice": {
+          "automates": [
+            "building code",
+            "testing code",
+            "deploying code"
+          ]
+        },
+        "Continuous Integration": {
+          "mechanism": "developers frequently push code to a shared repository",
+          "change_handling": [
+            "automatically tested",
+            "automatically built"
+          ]
+        },
+        "code": {
+          "destination": "shared repository"
+        },
+        "change": {
+          "automated_status": [
+            "tested",
+            "built"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "subject": "CI/CD",
+          "predicate": "is an abbreviation for",
+          "object": "Continuous Integration & Continuous Delivery/Deployment"
+        },
+        {
+          "subject": "CI/CD",
+          "predicate": "is a type of",
+          "object": "DevOps practice"
+        },
+        {
+          "subject": "DevOps practice",
+          "predicate": "automates",
+          "object": "building code"
+        },
+        {
+          "subject": "DevOps practice",
+          "predicate": "automates",
+          "object": "testing code"
+        },
+        {
+          "subject": "DevOps practice",
+          "predicate": "automates",
+          "object": "deploying code"
+        },
+        {
+          "subject": "Continuous Integration",
+          "predicate": "is abbreviated as",
+          "object": "CI"
+        },
+        {
+          "subject": "CI",
+          "predicate": "involves",
+          "object": "developers"
+        },
+        {
+          "subject": "developers",
+          "predicate": "push",
+          "object": "code"
+        },
+        {
+          "subject": "developers",
+          "predicate": "push code to",
+          "object": "shared repository"
+        },
+        {
+          "subject": "change",
+          "predicate": "is automatically tested"
+        },
+        {
+          "subject": "change",
+          "predicate": "is automatically built"
+        }
+      ],
+      "summary": "CI/CD, which stands for Continuous Integration and Continuous Delivery/Deployment, is a DevOps practice that automates the process of building, testing, and deploying code. Continuous Integration (CI) involves developers frequently pushing code to a shared repository, where each change is automatically tested and built."
+    }
+  },
+  {
+    "chunk_id": "chunk_6",
+    "text": "What happens in CI? Developer pushes code (Git)\nCI tool runs:\nBuild\nUnit tests\nErrors are detected early\nContinuous Delivery (CD)\nCD means code is automatically prepared and ready for deployment after passing tests. What happens ?",
+    "enriched": {
+      "text": "What happens in CI? Developer pushes code (Git)\nCI tool runs:\nBuild\nUnit tests\nErrors are detected early\nContinuous Delivery (CD)\nCD means code is automatically prepared and ready for deployment after passing tests. What happens ?",
+      "entities": [
+        {
+          "name": "Developer",
+          "type": "Person"
+        },
+        {
+          "name": "Code",
+          "type": "Artifact"
+        },
+        {
+          "name": "Git",
+          "type": "Tool"
+        },
+        {
+          "name": "CI tool",
+          "type": "Software"
+        },
+        {
+          "name": "Errors",
+          "type": "Problem"
+        },
+        {
+          "name": "Deployment",
+          "type": "Process"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "CI",
+          "type": "Process"
+        },
+        {
+          "name": "Build",
+          "type": "Process Step"
+        },
+        {
+          "name": "Unit tests",
+          "type": "Process Step"
+        },
+        {
+          "name": "Continuous Delivery",
+          "type": "Process"
+        },
+        {
+          "name": "Tests",
+          "type": "Process Step"
+        }
+      ],
+      "attributes": [
+        "early",
+        "automatically",
+        "prepared",
+        "ready"
+      ],
+      "relationships": [
+        {
+          "subject": "Developer",
+          "predicate": "pushes",
+          "object": "Code"
+        },
+        {
+          "subject": "Developer",
+          "predicate": "uses",
+          "object": "Git"
+        },
+        {
+          "subject": "CI tool",
+          "predicate": "runs",
+          "object": "Build"
+        },
+        {
+          "subject": "CI tool",
+          "predicate": "runs",
+          "object": "Unit tests"
+        },
+        {
+          "subject": "CI",
+          "predicate": "detects",
+          "object": "Errors"
+        },
+        {
+          "subject": "Errors",
+          "predicate": "are detected",
+          "object": "early"
+        },
+        {
+          "subject": "Continuous Delivery",
+          "predicate": "prepares",
+          "object": "Code"
+        },
+        {
+          "subject": "Code",
+          "predicate": "is prepared",
+          "object": "automatically"
+        },
+        {
+          "subject": "Code",
+          "predicate": "is ready for",
+          "object": "Deployment"
+        },
+        {
+          "subject": "Code",
+          "predicate": "passes",
+          "object": "Tests"
+        }
+      ],
+      "summary": "The text describes Continuous Integration (CI) and Continuous Delivery (CD). In CI, a developer pushes code, a CI tool builds it, runs unit tests, and detects errors early. Continuous Delivery (CD) ensures that code, after passing tests, is automatically prepared and ready for deployment."
+    }
+  },
+  {
+    "chunk_id": "chunk_7",
+    "text": "Code passes CI\nReady to deploy anytime\nDeployment needs manual approval\nContinuous Deployment\nCode is automatically deployed to production without human approval\nSimple Flow\nDeveloper \u2192 Git push \u2192 CI (build + test)\n\u2193\nCD (deploy to staging / production)",
+    "enriched": {
+      "text": "Code passes CI\nReady to deploy anytime\nDeployment needs manual approval\nContinuous Deployment\nCode is automatically deployed to production without human approval\nSimple Flow\nDeveloper \u2192 Git push \u2192 CI (build + test)\n\u2193\nCD (deploy to staging / production)",
+      "entities": [
+        {
+          "name": "Code",
+          "type": "Software Artifact"
+        },
+        {
+          "name": "CI",
+          "type": "Process"
+        },
+        {
+          "name": "Deployment",
+          "type": "Process"
+        },
+        {
+          "name": "Production",
+          "type": "Environment"
+        },
+        {
+          "name": "Developer",
+          "type": "Role"
+        },
+        {
+          "name": "Git push",
+          "type": "Action"
+        },
+        {
+          "name": "CD",
+          "type": "Process"
+        },
+        {
+          "name": "Staging",
+          "type": "Environment"
+        },
+        {
+          "name": "Manual Approval",
+          "type": "Requirement"
+        },
+        {
+          "name": "Human Approval",
+          "type": "Requirement"
+        },
+        {
+          "name": "Build",
+          "type": "Process Step"
+        },
+        {
+          "name": "Test",
+          "type": "Process Step"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "Flow",
+          "type": "Process Description"
+        },
+        {
+          "name": "Automation",
+          "type": "Principle"
+        },
+        {
+          "name": "Readiness",
+          "type": "State"
+        }
+      ],
+      "attributes": [
+        {
+          "entity": "Code",
+          "attribute": "status",
+          "value": "passes CI"
+        },
+        {
+          "entity": "Code",
+          "attribute": "readiness",
+          "value": "Ready to deploy"
+        },
+        {
+          "entity": "Deployment",
+          "attribute": "requirement",
+          "value": "manual approval"
+        },
+        {
+          "entity": "Code",
+          "attribute": "deployment_method_in_CD",
+          "value": "automatically deployed"
+        },
+        {
+          "entity": "Deployment",
+          "attribute": "approval_status_in_CD",
+          "value": "without human approval"
+        },
+        {
+          "entity": "Flow",
+          "attribute": "characteristic",
+          "value": "Simple"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "Code",
+          "predicate": "passes",
+          "object": "CI"
+        },
+        {
+          "subject": "Code",
+          "predicate": "is ready for",
+          "object": "Deployment"
+        },
+        {
+          "subject": "Deployment",
+          "predicate": "needs",
+          "object": "Manual Approval"
+        },
+        {
+          "subject": "CD",
+          "predicate": "is a form of",
+          "object": "Deployment"
+        },
+        {
+          "subject": "CD",
+          "predicate": "involves",
+          "object": "Automation"
+        },
+        {
+          "subject": "Code",
+          "predicate": "is automatically deployed to",
+          "object": "Production"
+        },
+        {
+          "subject": "Automatic Deployment",
+          "predicate": "occurs without",
+          "object": "Human Approval"
+        },
+        {
+          "subject": "Developer",
+          "predicate": "performs",
+          "object": "Git push"
+        },
+        {
+          "subject": "Git push",
+          "predicate": "triggers",
+          "object": "CI"
+        },
+        {
+          "subject": "CI",
+          "predicate": "includes",
+          "object": "Build"
+        },
+        {
+          "subject": "CI",
+          "predicate": "includes",
+          "object": "Test"
+        },
+        {
+          "subject": "CI",
+          "predicate": "leads to",
+          "object": "CD"
+        },
+        {
+          "subject": "CD",
+          "predicate": "deploys to",
+          "object": "Staging"
+        },
+        {
+          "subject": "CD",
+          "predicate": "deploys to",
+          "object": "Production"
+        }
+      ],
+      "summary": "The text describes two deployment scenarios: one where code passing CI is ready for deployment but requires manual approval, and Continuous Deployment (CD), a simple automated flow where a developer's Git push triggers CI (build + test), leading to automatic deployment to staging or production without human intervention."
+    }
+  },
+  {
+    "chunk_id": "chunk_8",
+    "text": "\u2193\nCD (deploy to staging / production)\nContainer Orchestration\nIt is the automation of container deployment, management, scaling, and networking.",
+    "enriched": {
+      "text": "\u2193\nCD (deploy to staging / production)\nContainer Orchestration\nIt is the automation of container deployment, management, scaling, and networking.",
+      "entities": [
+        {
+          "name": "CD",
+          "type": "Process"
+        },
+        {
+          "name": "staging",
+          "type": "Environment"
+        },
+        {
+          "name": "production",
+          "type": "Environment"
+        },
+        {
+          "name": "Container Orchestration",
+          "type": "Technology/Process"
+        },
+        {
+          "name": "container",
+          "type": "Software Unit"
+        }
+      ],
+      "concepts": [
+        "Automation",
+        "Deployment",
+        "Management",
+        "Scaling",
+        "Networking"
+      ],
+      "attributes": [
+        "CD is a deployment process",
+        "Container Orchestration involves automation"
+      ],
+      "relationships": [
+        {
+          "subject": "CD",
+          "predicate": "involves deployment to",
+          "object": "staging"
+        },
+        {
+          "subject": "CD",
+          "predicate": "involves deployment to",
+          "object": "production"
+        },
+        {
+          "subject": "Container Orchestration",
+          "predicate": "automates",
+          "object": "Deployment"
+        },
+        {
+          "subject": "Container Orchestration",
+          "predicate": "automates",
+          "object": "Management"
+        },
+        {
+          "subject": "Container Orchestration",
+          "predicate": "automates",
+          "object": "Scaling"
+        },
+        {
+          "subject": "Container Orchestration",
+          "predicate": "automates",
+          "object": "Networking"
+        },
+        {
+          "subject": "Deployment",
+          "predicate": "applies to",
+          "object": "container"
+        },
+        {
+          "subject": "Management",
+          "predicate": "applies to",
+          "object": "container"
+        },
+        {
+          "subject": "Scaling",
+          "predicate": "applies to",
+          "object": "container"
+        },
+        {
+          "subject": "Networking",
+          "predicate": "applies to",
+          "object": "container"
+        }
+      ],
+      "summary": "CD is the process of deploying to staging and production environments. Container Orchestration is the automation of container deployment, management, scaling, and networking."
+    }
+  },
+  {
+    "chunk_id": "chunk_9",
+    "text": "Managing multiple containers manually is complex\nEnsures high availability\nMaintains system stability\nBefore Vs After\nBefore\nAfter\nManual scaling\nAuto scaling\nNo recovery\nSelf-healing\nComplex networking\nBuilt-in networking\nDowntime during updates\nRolling updates",
+    "enriched": {
+      "text": "Managing multiple containers manually is complex\nEnsures high availability\nMaintains system stability\nBefore Vs After\nBefore\nAfter\nManual scaling\nAuto scaling\nNo recovery\nSelf-healing\nComplex networking\nBuilt-in networking\nDowntime during updates\nRolling updates",
+      "entities": [
+        {
+          "name": "Manual container management",
+          "type": "Process"
+        },
+        {
+          "name": "Multiple containers",
+          "type": "System Component"
+        },
+        {
+          "name": "High availability",
+          "type": "System Quality"
+        },
+        {
+          "name": "System stability",
+          "type": "System Quality"
+        },
+        {
+          "name": "Manual scaling",
+          "type": "Process"
+        },
+        {
+          "name": "Auto scaling",
+          "type": "Process"
+        },
+        {
+          "name": "No recovery",
+          "type": "System State"
+        },
+        {
+          "name": "Self-healing",
+          "type": "System Capability"
+        },
+        {
+          "name": "Complex networking",
+          "type": "System Aspect"
+        },
+        {
+          "name": "Built-in networking",
+          "type": "System Aspect"
+        },
+        {
+          "name": "Downtime during updates",
+          "type": "System State"
+        },
+        {
+          "name": "Rolling updates",
+          "type": "Process"
+        },
+        {
+          "name": "Before state",
+          "type": "Abstract State"
+        },
+        {
+          "name": "After state",
+          "type": "Abstract State"
+        }
+      ],
+      "concepts": [
+        "Complexity",
+        "Comparison",
+        "System management",
+        "Scaling",
+        "Networking",
+        "System resilience",
+        "System updates",
+        "Automation"
+      ],
+      "attributes": [
+        "complex",
+        "high",
+        "stable",
+        "manual",
+        "auto",
+        "self",
+        "built-in",
+        "rolling"
+      ],
+      "relationships": [
+        {
+          "subject": "Manual container management",
+          "predicate": "is",
+          "object": "complex"
+        },
+        {
+          "subject": "After state",
+          "predicate": "ensures",
+          "object": "High availability"
+        },
+        {
+          "subject": "After state",
+          "predicate": "maintains",
+          "object": "System stability"
+        },
+        {
+          "subject": "Before state",
+          "predicate": "features",
+          "object": "Manual scaling"
+        },
+        {
+          "subject": "After state",
+          "predicate": "features",
+          "object": "Auto scaling"
+        },
+        {
+          "subject": "Before state",
+          "predicate": "features",
+          "object": "No recovery"
+        },
+        {
+          "subject": "After state",
+          "predicate": "features",
+          "object": "Self-healing"
+        },
+        {
+          "subject": "Before state",
+          "predicate": "features",
+          "object": "Complex networking"
+        },
+        {
+          "subject": "After state",
+          "predicate": "features",
+          "object": "Built-in networking"
+        },
+        {
+          "subject": "Before state",
+          "predicate": "features",
+          "object": "Downtime during updates"
+        },
+        {
+          "subject": "After state",
+          "predicate": "features",
+          "object": "Rolling updates"
+        },
+        {
+          "subject": "Auto scaling",
+          "predicate": "improves upon",
+          "object": "Manual scaling"
+        },
+        {
+          "subject": "Self-healing",
+          "predicate": "improves upon",
+          "object": "No recovery"
+        },
+        {
+          "subject": "Built-in networking",
+          "predicate": "improves upon",
+          "object": "Complex networking"
+        },
+        {
+          "subject": "Rolling updates",
+          "predicate": "improves upon",
+          "object": "Downtime during updates"
+        }
+      ],
+      "summary": "The text compares a 'Before' state of system management, characterized by manual processes, lack of recovery, complex networking, and downtime during updates, with an 'After' state that offers auto-scaling, self-healing, built-in networking, and rolling updates, leading to high availability and system stability."
+    }
+  },
+  {
+    "chunk_id": "chunk_10",
+    "text": "Downtime during updates\nRolling updates\nCore Features\nAuto Scaling\nAutomatically increase/decrease container instances based on load\nSelf-Healing\nRestarts failed containers\nunhealthy ones\nLoad Balancing\nDistributes traffic evenly across containers.",
+    "enriched": {
+      "text": "Downtime during updates\nRolling updates\nCore Features\nAuto Scaling\nAutomatically increase/decrease container instances based on load\nSelf-Healing\nRestarts failed containers\nunhealthy ones\nLoad Balancing\nDistributes traffic evenly across containers.",
+      "entities": [
+        {
+          "name": "Downtime",
+          "type": "Problem"
+        },
+        {
+          "name": "Updates",
+          "type": "Process"
+        },
+        {
+          "name": "Rolling updates",
+          "type": "Feature"
+        },
+        {
+          "name": "Core Features",
+          "type": "Category"
+        },
+        {
+          "name": "Auto Scaling",
+          "type": "Feature"
+        },
+        {
+          "name": "Container instances",
+          "type": "Resource"
+        },
+        {
+          "name": "Load",
+          "type": "Metric"
+        },
+        {
+          "name": "Self-Healing",
+          "type": "Feature"
+        },
+        {
+          "name": "Failed containers",
+          "type": "Resource State"
+        },
+        {
+          "name": "Unhealthy ones",
+          "type": "Resource State"
+        },
+        {
+          "name": "Load Balancing",
+          "type": "Feature"
+        },
+        {
+          "name": "Traffic",
+          "type": "Data Flow"
+        },
+        {
+          "name": "Containers",
+          "type": "Resource"
+        }
+      ],
+      "concepts": [
+        "Scalability",
+        "Resilience",
+        "Automation",
+        "Load Management",
+        "High Availability"
+      ],
+      "attributes": [
+        "Automatically increase/decrease container instances based on load",
+        "Restarts failed containers",
+        "Restarts unhealthy ones",
+        "Distributes traffic evenly across containers"
+      ],
+      "relationships": [
+        {
+          "subject": "Downtime",
+          "predicate": "occurs during",
+          "object": "Updates"
+        },
+        {
+          "subject": "Rolling updates",
+          "predicate": "mitigates",
+          "object": "Downtime"
+        },
+        {
+          "subject": "Core Features",
+          "predicate": "include",
+          "object": "Auto Scaling"
+        },
+        {
+          "subject": "Core Features",
+          "predicate": "include",
+          "object": "Self-Healing"
+        },
+        {
+          "subject": "Core Features",
+          "predicate": "include",
+          "object": "Load Balancing"
+        },
+        {
+          "subject": "Auto Scaling",
+          "predicate": "increases/decreases",
+          "object": "Container instances"
+        },
+        {
+          "subject": "Auto Scaling",
+          "predicate": "based on",
+          "object": "Load"
+        },
+        {
+          "subject": "Self-Healing",
+          "predicate": "restarts",
+          "object": "Failed containers"
+        },
+        {
+          "subject": "Self-Healing",
+          "predicate": "restarts",
+          "object": "Unhealthy ones"
+        },
+        {
+          "subject": "Load Balancing",
+          "predicate": "distributes",
+          "object": "Traffic"
+        },
+        {
+          "subject": "Load Balancing",
+          "predicate": "distributes traffic across",
+          "object": "Containers"
+        }
+      ],
+      "summary": "The text describes core features for managing containerized applications, including Rolling Updates to minimize downtime, Auto Scaling for dynamic resource adjustment based on load, Self-Healing to restart problematic containers, and Load Balancing for even traffic distribution. These features collectively enhance the reliability and performance of container deployments."
+    }
+  },
+  {
+    "chunk_id": "chunk_11",
+    "text": "Rolling Updates\nUpdate applications without downtime\nGradual replacement of old versions\nWhat is Kubernetes? Kubernetes (K8s) is an open-source container orchestration platform used to manage containerized applications.",
+    "enriched": {
+      "text": "Rolling Updates\nUpdate applications without downtime\nGradual replacement of old versions\nWhat is Kubernetes? Kubernetes (K8s) is an open-source container orchestration platform used to manage containerized applications.",
+      "entities": [
+        {
+          "name": "Rolling Updates",
+          "type": "Process"
+        },
+        {
+          "name": "Kubernetes",
+          "type": "Software Platform"
+        },
+        {
+          "name": "K8s",
+          "type": "Alias"
+        },
+        {
+          "name": "Applications",
+          "type": "Software"
+        },
+        {
+          "name": "Old versions",
+          "type": "Software Component"
+        },
+        {
+          "name": "Container orchestration platform",
+          "type": "Software Category"
+        },
+        {
+          "name": "Containerized applications",
+          "type": "Software Category"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "Downtime",
+          "type": "State"
+        },
+        {
+          "name": "Replacement",
+          "type": "Action"
+        },
+        {
+          "name": "Update",
+          "type": "Action"
+        },
+        {
+          "name": "Management",
+          "type": "Action"
+        }
+      ],
+      "attributes": [
+        "open-source",
+        "container orchestration",
+        "without downtime",
+        "gradual"
+      ],
+      "relationships": [
+        {
+          "subject": "Rolling Updates",
+          "predicate": "enables",
+          "object": "Update applications"
+        },
+        {
+          "subject": "Update applications",
+          "predicate": "occurs without",
+          "object": "Downtime"
+        },
+        {
+          "subject": "Rolling Updates",
+          "predicate": "involves",
+          "object": "Gradual replacement of old versions"
+        },
+        {
+          "subject": "Kubernetes",
+          "predicate": "is an alias for",
+          "object": "K8s"
+        },
+        {
+          "subject": "Kubernetes",
+          "predicate": "is a type of",
+          "object": "Container orchestration platform"
+        },
+        {
+          "subject": "Container orchestration platform",
+          "predicate": "is",
+          "object": "open-source"
+        },
+        {
+          "subject": "Kubernetes",
+          "predicate": "manages",
+          "object": "Containerized applications"
+        }
+      ],
+      "summary": "The text describes Rolling Updates as a method for updating applications without downtime through gradual replacement. It also defines Kubernetes (K8s) as an open-source container orchestration platform used for managing containerized applications."
+    }
+  },
+  {
+    "chunk_id": "chunk_12",
+    "text": "Basic Concepts\nCluster : A group of machines (nodes) running containers. Node:   A single machine (VM or physical) in a cluster.",
+    "enriched": {
+      "text": "Basic Concepts\nCluster : A group of machines (nodes) running containers. Node:   A single machine (VM or physical) in a cluster.",
+      "entities": [
+        {
+          "name": "Cluster",
+          "type": "System Component"
+        },
+        {
+          "name": "Node",
+          "type": "System Component"
+        },
+        {
+          "name": "Machine",
+          "type": "Hardware Unit"
+        },
+        {
+          "name": "Container",
+          "type": "Software Unit"
+        },
+        {
+          "name": "VM",
+          "type": "Machine Type"
+        },
+        {
+          "name": "Physical Machine",
+          "type": "Machine Type"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "Group",
+          "type": "Collection"
+        },
+        {
+          "name": "Running",
+          "type": "Activity"
+        },
+        {
+          "name": "Single",
+          "type": "Quantity"
+        }
+      ],
+      "attributes": [
+        {
+          "entity": "Cluster",
+          "attribute": "composition",
+          "value": "group of machines (nodes)"
+        },
+        {
+          "entity": "Cluster",
+          "attribute": "function",
+          "value": "running containers"
+        },
+        {
+          "entity": "Node",
+          "attribute": "quantity",
+          "value": "single"
+        },
+        {
+          "entity": "Node",
+          "attribute": "type",
+          "value": "machine"
+        },
+        {
+          "entity": "Node",
+          "attribute": "location",
+          "value": "in a cluster"
+        },
+        {
+          "entity": "Machine",
+          "attribute": "possible_type",
+          "value": "VM"
+        },
+        {
+          "entity": "Machine",
+          "attribute": "possible_type",
+          "value": "physical"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "Cluster",
+          "predicate": "consists_of",
+          "object": "Machine"
+        },
+        {
+          "subject": "Machine",
+          "predicate": "is_referred_to_as",
+          "object": "Node"
+        },
+        {
+          "subject": "Node",
+          "predicate": "runs",
+          "object": "Container"
+        },
+        {
+          "subject": "Node",
+          "predicate": "is_a",
+          "object": "Machine"
+        },
+        {
+          "subject": "Node",
+          "predicate": "is_part_of",
+          "object": "Cluster"
+        },
+        {
+          "subject": "Machine",
+          "predicate": "can_be_a",
+          "object": "VM"
+        },
+        {
+          "subject": "Machine",
+          "predicate": "can_be_a",
+          "object": "Physical Machine"
+        }
+      ],
+      "summary": "The text defines 'Cluster' as a group of machines (nodes) that run containers, and 'Node' as a single machine, which can be a VM or physical, operating within a cluster."
+    }
+  },
+  {
+    "chunk_id": "chunk_13",
+    "text": "Pod :    Smallest deployable unit\nContains one or more containers\nCore Components\nDeployment\nManages application updates\nEnsures desired number of pods\nReplicaSet\nMaintains a fixed number of running pods\nService\nExposes pods to network Types:\nClusterIP (internal)",
+    "enriched": {
+      "text": "Pod :    Smallest deployable unit\nContains one or more containers\nCore Components\nDeployment\nManages application updates\nEnsures desired number of pods\nReplicaSet\nMaintains a fixed number of running pods\nService\nExposes pods to network Types:\nClusterIP (internal)",
+      "entities": [
+        {
+          "name": "Pod",
+          "type": "Kubernetes Component"
+        },
+        {
+          "name": "Container",
+          "type": "Software Component"
+        },
+        {
+          "name": "Deployment",
+          "type": "Kubernetes Component"
+        },
+        {
+          "name": "application updates",
+          "type": "Process"
+        },
+        {
+          "name": "ReplicaSet",
+          "type": "Kubernetes Component"
+        },
+        {
+          "name": "Service",
+          "type": "Kubernetes Component"
+        },
+        {
+          "name": "Network",
+          "type": "Infrastructure"
+        },
+        {
+          "name": "ClusterIP",
+          "type": "Service Type"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "Smallest deployable unit"
+        },
+        {
+          "name": "Core Components"
+        },
+        {
+          "name": "desired number of pods"
+        },
+        {
+          "name": "fixed number of running pods"
+        }
+      ],
+      "attributes": [
+        {
+          "entity": "ClusterIP",
+          "attribute": "internal"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "Pod",
+          "predicate": "IS_A",
+          "object": "Smallest deployable unit"
+        },
+        {
+          "subject": "Pod",
+          "predicate": "CONTAINS",
+          "object": "Container"
+        },
+        {
+          "subject": "Deployment",
+          "predicate": "MANAGES",
+          "object": "application updates"
+        },
+        {
+          "subject": "Deployment",
+          "predicate": "ENSURES",
+          "object": "desired number of pods"
+        },
+        {
+          "subject": "ReplicaSet",
+          "predicate": "MAINTAINS",
+          "object": "fixed number of running pods"
+        },
+        {
+          "subject": "Service",
+          "predicate": "EXPOSES",
+          "object": "Pod"
+        },
+        {
+          "subject": "Service",
+          "predicate": "EXPOSES_TO",
+          "object": "Network"
+        },
+        {
+          "subject": "Service",
+          "predicate": "HAS_TYPE",
+          "object": "ClusterIP"
+        }
+      ],
+      "summary": "The text describes key Kubernetes components: Pods (smallest deployable units containing containers), Deployments (managing application updates and ensuring a desired number of pods), ReplicaSets (maintaining a fixed number of running pods), and Services (exposing pods to the network, with types like ClusterIP for internal access)."
+    }
+  },
+  {
+    "chunk_id": "chunk_14",
+    "text": "ClusterIP (internal)\nNodePort (external)\nLoadBalancer (cloud)\nIngress\nManages HTTP/HTTPS routing\nProvides external access via domain names\nConfiguration & Storage\nConfigMap\nStores non-sensitive configuration data\nSecrets\nStores sensitive data (passwords, tokens)",
+    "enriched": {
+      "text": "ClusterIP (internal)\nNodePort (external)\nLoadBalancer (cloud)\nIngress\nManages HTTP/HTTPS routing\nProvides external access via domain names\nConfiguration & Storage\nConfigMap\nStores non-sensitive configuration data\nSecrets\nStores sensitive data (passwords, tokens)",
+      "entities": [
+        {
+          "name": "ClusterIP",
+          "type": "Network Service"
+        },
+        {
+          "name": "NodePort",
+          "type": "Network Service"
+        },
+        {
+          "name": "LoadBalancer",
+          "type": "Network Service"
+        },
+        {
+          "name": "Ingress",
+          "type": "Network Service"
+        },
+        {
+          "name": "ConfigMap",
+          "type": "Configuration Object"
+        },
+        {
+          "name": "Secrets",
+          "type": "Configuration Object"
+        },
+        {
+          "name": "HTTP/HTTPS routing",
+          "type": "Functionality"
+        },
+        {
+          "name": "external access",
+          "type": "Functionality"
+        },
+        {
+          "name": "domain names",
+          "type": "Identifier Type"
+        },
+        {
+          "name": "non-sensitive configuration data",
+          "type": "Data Type"
+        },
+        {
+          "name": "sensitive data",
+          "type": "Data Type"
+        },
+        {
+          "name": "passwords",
+          "type": "Data Type"
+        },
+        {
+          "name": "tokens",
+          "type": "Data Type"
+        }
+      ],
+      "concepts": [
+        "internal",
+        "external",
+        "cloud",
+        "Configuration & Storage"
+      ],
+      "attributes": [
+        {
+          "entity": "ClusterIP",
+          "attribute": "access_scope",
+          "value": "internal"
+        },
+        {
+          "entity": "NodePort",
+          "attribute": "access_scope",
+          "value": "external"
+        },
+        {
+          "entity": "LoadBalancer",
+          "attribute": "deployment_environment",
+          "value": "cloud"
+        },
+        {
+          "entity": "ConfigMap",
+          "attribute": "data_sensitivity",
+          "value": "non-sensitive"
+        },
+        {
+          "entity": "Secrets",
+          "attribute": "data_sensitivity",
+          "value": "sensitive"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "Ingress",
+          "predicate": "manages",
+          "object": "HTTP/HTTPS routing"
+        },
+        {
+          "subject": "Ingress",
+          "predicate": "provides",
+          "object": "external access"
+        },
+        {
+          "subject": "external access",
+          "predicate": "is provided via",
+          "object": "domain names"
+        },
+        {
+          "subject": "ConfigMap",
+          "predicate": "stores",
+          "object": "non-sensitive configuration data"
+        },
+        {
+          "subject": "Secrets",
+          "predicate": "stores",
+          "object": "sensitive data"
+        },
+        {
+          "subject": "sensitive data",
+          "predicate": "includes",
+          "object": "passwords"
+        },
+        {
+          "subject": "sensitive data",
+          "predicate": "includes",
+          "object": "tokens"
+        }
+      ],
+      "summary": "The text outlines various Kubernetes networking services and configuration management objects. ClusterIP provides internal access, NodePort enables external access, and LoadBalancer offers cloud-specific external access. Ingress manages HTTP/HTTPS routing and provides external access via domain names. For configuration, ConfigMap stores non-sensitive data, while Secrets stores sensitive data such as passwords and tokens."
+    }
+  },
+  {
+    "chunk_id": "chunk_15",
+    "text": "Secrets\nStores sensitive data (passwords, tokens)\nPersistent Volume (PV)\nProvides durable storage independent of pod lifecycle\nAdvanced Concepts\nNetworking\nEach pod has its own IP\nServices provide stable networking\nScaling & Self-Healing",
+    "enriched": {
+      "text": "Secrets\nStores sensitive data (passwords, tokens)\nPersistent Volume (PV)\nProvides durable storage independent of pod lifecycle\nAdvanced Concepts\nNetworking\nEach pod has its own IP\nServices provide stable networking\nScaling & Self-Healing",
+      "entities": [
+        {
+          "name": "Secrets",
+          "type": "Kubernetes Resource"
+        },
+        {
+          "name": "sensitive data",
+          "type": "Data Category"
+        },
+        {
+          "name": "passwords",
+          "type": "Sensitive Data"
+        },
+        {
+          "name": "tokens",
+          "type": "Sensitive Data"
+        },
+        {
+          "name": "Persistent Volume",
+          "type": "Kubernetes Resource"
+        },
+        {
+          "name": "PV",
+          "type": "Acronym"
+        },
+        {
+          "name": "durable storage",
+          "type": "Storage Type"
+        },
+        {
+          "name": "pod lifecycle",
+          "type": "Kubernetes Concept"
+        },
+        {
+          "name": "pod",
+          "type": "Kubernetes Resource"
+        },
+        {
+          "name": "IP",
+          "type": "Network Identifier"
+        },
+        {
+          "name": "Services",
+          "type": "Kubernetes Resource"
+        },
+        {
+          "name": "networking",
+          "type": "System Aspect"
+        }
+      ],
+      "concepts": [
+        {
+          "name": "Secrets Management"
+        },
+        {
+          "name": "Persistent Storage"
+        },
+        {
+          "name": "Advanced Concepts"
+        },
+        {
+          "name": "Networking"
+        },
+        {
+          "name": "Scaling"
+        },
+        {
+          "name": "Self-Healing"
+        }
+      ],
+      "attributes": [
+        "sensitive",
+        "durable",
+        "independent of pod lifecycle",
+        "own",
+        "stable"
+      ],
+      "relationships": [
+        {
+          "subject": "Secrets",
+          "predicate": "stores",
+          "object": "sensitive data"
+        },
+        {
+          "subject": "sensitive data",
+          "predicate": "includes",
+          "object": "passwords"
+        },
+        {
+          "subject": "sensitive data",
+          "predicate": "includes",
+          "object": "tokens"
+        },
+        {
+          "subject": "Persistent Volume",
+          "predicate": "provides",
+          "object": "durable storage"
+        },
+        {
+          "subject": "durable storage",
+          "predicate": "is independent of",
+          "object": "pod lifecycle"
+        },
+        {
+          "subject": "pod",
+          "predicate": "has its own",
+          "object": "IP"
+        },
+        {
+          "subject": "Services",
+          "predicate": "provide",
+          "object": "stable networking"
+        }
+      ],
+      "summary": "The text introduces key Kubernetes concepts: Secrets for storing sensitive data like passwords and tokens, Persistent Volumes (PV) for durable storage independent of pod lifecycle, and advanced concepts including Networking (pods have IPs, Services provide stable networking), Scaling, and Self-Healing."
+    }
+  },
+  {
+    "chunk_id": "chunk_16",
+    "text": "Scaling & Self-Healing\nAuto-scaling using HPA (Horizontal Pod Autoscaler)\nRestarts failed pods automatically\nRolling Updates\nZero downtime deployments\nRollback support\nWhat is AKS (Azure Kubernetes Service)?",
+    "enriched": {
+      "text": "Scaling & Self-Healing\nAuto-scaling using HPA (Horizontal Pod Autoscaler)\nRestarts failed pods automatically\nRolling Updates\nZero downtime deployments\nRollback support\nWhat is AKS (Azure Kubernetes Service)?",
+      "entities": [
+        {
+          "name": "HPA",
+          "type": "Technology Component"
+        },
+        {
+          "name": "Horizontal Pod Autoscaler",
+          "type": "Technology Component"
+        },
+        {
+          "name": "pods",
+          "type": "Kubernetes Resource"
+        },
+        {
+          "name": "AKS",
+          "type": "Cloud Service"
+        },
+        {
+          "name": "Azure Kubernetes Service",
+          "type": "Cloud Service"
+        }
+      ],
+      "concepts": [
+        "Scaling",
+        "Self-Healing",
+        "Auto-scaling",
+        "Rolling Updates",
+        "Zero downtime deployments",
+        "Rollback support",
+        "Deployments",
+        "Automatic restarts"
+      ],
+      "attributes": [
+        "failed",
+        "zero downtime",
+        "automatic"
+      ],
+      "relationships": [
+        {
+          "subject": "Auto-scaling",
+          "predicate": "uses",
+          "object": "HPA"
+        },
+        {
+          "subject": "HPA",
+          "predicate": "is",
+          "object": "Horizontal Pod Autoscaler"
+        },
+        {
+          "subject": "Self-Healing",
+          "predicate": "involves",
+          "object": "Automatic restarts"
+        },
+        {
+          "subject": "Automatic restarts",
+          "predicate": "target",
+          "object": "failed pods"
+        },
+        {
+          "subject": "Rolling Updates",
+          "predicate": "enable",
+          "object": "Zero downtime deployments"
+        },
+        {
+          "subject": "Deployments",
+          "predicate": "have",
+          "object": "Rollback support"
+        },
+        {
+          "subject": "AKS",
+          "predicate": "is",
+          "object": "Azure Kubernetes Service"
+        },
+        {
+          "subject": "The text",
+          "predicate": "introduces",
+          "object": "AKS"
+        }
+      ],
+      "summary": "The text describes key features for managing applications, including scaling (auto-scaling with HPA), self-healing (automatic pod restarts), and deployment strategies (rolling updates, zero downtime, rollback support). It concludes by asking about AKS (Azure Kubernetes Service)."
+    }
+  },
+  {
+    "chunk_id": "chunk_17",
+    "text": "AKS is a managed Kubernetes service by Microsoft Azure. Key Benefits:\nNo need to manage control plane\nEasy scaling\nIntegrated with:\nAzure DevOps\nAzure Monitor\nAzure Container Registry",
+    "enriched": {
+      "text": "AKS is a managed Kubernetes service by Microsoft Azure. Key Benefits:\nNo need to manage control plane\nEasy scaling\nIntegrated with:\nAzure DevOps\nAzure Monitor\nAzure Container Registry",
+      "entities": [
+        {
+          "name": "AKS",
+          "type": "Service"
+        },
+        {
+          "name": "Kubernetes",
+          "type": "Technology"
+        },
+        {
+          "name": "Microsoft Azure",
+          "type": "Cloud Provider"
+        },
+        {
+          "name": "Azure DevOps",
+          "type": "Service"
+        },
+        {
+          "name": "Azure Monitor",
+          "type": "Service"
+        },
+        {
+          "name": "Azure Container Registry",
+          "type": "Service"
+        },
+        {
+          "name": "Control Plane",
+          "type": "Component"
+        }
+      ],
+      "concepts": [
+        "Managed Service",
+        "Container Orchestration",
+        "Cloud Computing",
+        "Scalability",
+        "Integration"
+      ],
+      "attributes": [
+        {
+          "entity": "AKS",
+          "attribute": "Type",
+          "value": "managed Kubernetes service"
+        },
+        {
+          "entity": "AKS",
+          "attribute": "Provider",
+          "value": "Microsoft Azure"
+        },
+        {
+          "entity": "AKS",
+          "attribute": "Benefit",
+          "value": "No need to manage control plane"
+        },
+        {
+          "entity": "AKS",
+          "attribute": "Benefit",
+          "value": "Easy scaling"
+        },
+        {
+          "entity": "AKS",
+          "attribute": "Integration",
+          "value": "Azure DevOps"
+        },
+        {
+          "entity": "AKS",
+          "attribute": "Integration",
+          "value": "Azure Monitor"
+        },
+        {
+          "entity": "AKS",
+          "attribute": "Integration",
+          "value": "Azure Container Registry"
+        }
+      ],
+      "relationships": [
+        {
+          "subject": "AKS",
+          "predicate": "is a",
+          "object": "managed Kubernetes service"
+        },
+        {
+          "subject": "AKS",
+          "predicate": "provided by",
+          "object": "Microsoft Azure"
+        },
+        {
+          "subject": "AKS",
+          "predicate": "offers benefit",
+          "object": "No need to manage control plane"
+        },
+        {
+          "subject": "AKS",
+          "predicate": "offers benefit",
+          "object": "Easy scaling"
+        },
+        {
+          "subject": "AKS",
+          "predicate": "is integrated with",
+          "object": "Azure DevOps"
+        },
+        {
+          "subject": "AKS",
+          "predicate": "is integrated with",
+          "object": "Azure Monitor"
+        },
+        {
+          "subject": "AKS",
+          "predicate": "is integrated with",
+          "object": "Azure Container Registry"
+        }
+      ],
+      "summary": "AKS is Microsoft Azure's managed Kubernetes service, offering benefits such as not needing to manage the control plane and easy scaling. It is integrated with other Azure services including Azure DevOps, Azure Monitor, and Azure Container Registry."
+    }
+  }
+]

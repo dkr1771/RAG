@@ -1,0 +1,62 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environment
+# =========================
+myenv/
+venv/
+env/
+.venv/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
+# VS Code / Editors
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs & Temp
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Build / Cache
+# =========================
+.cache/
+dist/
+build/
+
+# =========================
+# Jupyter / Others
+# =========================
+*.ipynb_checkpoints
+
+# =========================
+# Test files (optional)
+# =========================
+# Uncomment if you want to ignore test scripts
+# test_*.py
+# *_test.py
+
+chroma_db/
+chromadb/
+*.parquet
